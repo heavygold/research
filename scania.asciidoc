@@ -265,6 +265,26 @@ An option for the 6x4 <<sus_heavy_balance>> on <<m2>> with RBP830\RBP831 for the
 
 Used on <<m4>> and forward. Visually different from previous Rx830 with more squarish housing to improve ground clearance.
 
+== Special Editions
+
+=== Dark Diamond
+
+Early 2010. Limited to 100 units globaly. In cooperation with Svempas <<b9>>.
+
+Topline R cab, Euro 5, v8 engine. The units are numbered and each is signed by Sven-Erik (Svempa) Bergendahl.
+
+Carbon blue Metallic paintwork and special graphics.
+
+=== Black Amber
+
+Early 2011. Limited to 100 units. In cooperation with Svempas <<b8>>.
+
+Scania Highline or Scania Topline cabs. 15.6 or 16.4 v8 Euro 3, Euro 4, Euro 5 and EEV engines can be specified, with outputs ranging from 500 hp and 2,400 Nm up to a whopping 730 hp and 3,500 Nm on the most powerful model. 
+
+Paintwork of dark brown metallic and special high quality materials abound in the interior.
+
+Tractors or rigids in the following configurations: 4x2, 6x2, 6x4, 8x2, 8x4
+
 == Kits
 
 Most of Scania marks (since mark 2) were offered by Italeri. Mostly as tractors, some as rigid. Marks 2 and 3 were offered as 6x2 tractors and ridigs but mark 4 and forward were offered only as a 4x2.
@@ -312,3 +332,5 @@ Most of Scania marks (since mark 2) were offered by Italeri. Mostly as tractors,
 of everything] Scania Press Release, August 23, 2016
 * [[[b6,6]]] link:https://truckinfocus.com/encyclopedia/history/the-scania-chronicle?page=6[The Scania Chronicle (page 6)] TruckInFocus.com
 * [[[b7,7]]] Scania sales brochure (German), 0402-83-09, 1983
+* [[[b8,8]]] Scania press release (P11101EN), 17 January 2011
+* [[[b9,9]]] Scania sales brochure, January 2010
