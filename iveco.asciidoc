@@ -1,0 +1,44 @@
+= Iveco
+:nofooter:
+
+== Introduction
+
+== Marks
+
+[id=m1,reftext=Mk. 1]
+=== Mark 1
+
+1976 -> 1984
+
+Turbo series. Using Fiat cabs
+
+=== Mark 2
+
+1984 -> 1993
+
+Turbostar
+
+=== Mark 3
+
+1993 -> 2003
+
+EuroStar
+
+=== Mark 4
+
+2002 -> 2021
+
+Stralis
+
+=== Mark 5
+
+2021 -> Present
+
+S-Way
+
+[bibliography]
+== References
+
+* [[[b1,1]]] link:https://en.wikipedia.org/wiki/Iveco_EuroStar[Iveco EuroStar] Wikipedia
+* [[[b2,2]]] link:https://en.wikipedia.org/wiki/Iveco_Stralis[Iveco Stralis] Wikipedia
+* [[[b3,3]]] link:https://en.wikipedia.org/wiki/Iveco_S-Way[Iveco S-Way] Wikipedia
