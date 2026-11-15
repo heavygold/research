@@ -480,6 +480,10 @@ The forth digit is the type number of the hub reduction gear. 0 = no hub reducti
 * PMR2541M -> PMA1841 + PR1841
 * PMR3345H -> PMA1845 + PR1845
 
+== Colors and Paints
+
+Since August 1999 the chassis are painted grey. Before that,  Enduro Red was used <<b19>>.
+
 == Special\limited editions
 
 === Route 66
@@ -534,3 +538,4 @@ All Italeri kits include the EE9 Mack v8 engine from the initail release footnot
 * [[[b16,16]]] Renault sale brochure, May 1993, Ref. 50 10 819 415 
 * [[[b17,17]]] Renault sale brochure, August 2001, Ref. 50 02 001 867 
 * [[[b18,18]]] link:https://www.fondationberliet.org/ressources-documentaires-archives/galerie/renault-rvi-ae-magnum/[Renault AE Magnum: the 36th anniversary album] FondationBerliet.org
+* [[[b19, 19]]] Guide For The Fitting Of Bodywork For The Renault Magnum, page A11, DT 2/368, July 2001
