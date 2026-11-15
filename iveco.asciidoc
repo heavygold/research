@@ -3,20 +3,38 @@
 
 == Introduction
 
+Iveco, Industria Veicoli Commerciali (Industrial Vehicles Corporation), was created in 1975 by merging Fiat Veicoli Industriali (with headquarters in Turin, Italy), OM (Brescia, Italy), Lancia Veicoli Speciali (Italy), Unic (France) and Magirus-Deutz (Germany)
+
+Iveco commercial vehicles division was sold to the Indian Tata corporation on July 2025
+
 == Marks
 
 [id=m1,reftext=Mk. 1]
-=== Mark 1
+=== Mark 1a
 
-1976 -> 1984
+1976 -> 1981
 
-Turbo series. Using Fiat cabs
+Using Fiat cabs
+
+=== Mark 1b
+
+1982 -> 1986
+
+Turbo series
+
+=== Mark 1c
+
+1982 -> 1988
+
+Turbo Type II
 
 === Mark 2
 
 1984 -> 1993
 
 Turbostar
+
+Plastic 2 lower steps with IVECO logo stamped in the plastic under the second step
 
 === Mark 3
 
@@ -36,9 +54,21 @@ Stralis
 
 S-Way
 
+== Special Editions
+
+=== Cowboy Edition
+
+1981
+
+=== California Edition
+
+1984
+
 [bibliography]
 == References
 
 * [[[b1,1]]] link:https://en.wikipedia.org/wiki/Iveco_EuroStar[Iveco EuroStar] Wikipedia
 * [[[b2,2]]] link:https://en.wikipedia.org/wiki/Iveco_Stralis[Iveco Stralis] Wikipedia
 * [[[b3,3]]] link:https://en.wikipedia.org/wiki/Iveco_S-Way[Iveco S-Way] Wikipedia
+* [[[b4,4]]] link:https://focusontransport.co.za/iveco-through-the-decades/[Iveco through the decades] Focus on Transpost and Logistics
+* [[[b5,5]]] link:https://en.wikipedia.org/wiki/Iveco[Iveco] Wikipedia
