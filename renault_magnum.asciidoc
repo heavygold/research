@@ -1,4 +1,4 @@
-= Renault M-Series
+= Renault AE\M Series
 :nofooter:
 
 == Introduction
@@ -467,7 +467,7 @@ Example axle code:  PMA2141
 * PMA = Tandem unit middle axle with adaptor gear
 * PSA = Single rear axle with adaptor gear
 
-The next two digits (sometimes only a space a single digit) is the load rating of the axle in metric tons.
+The next two digits (sometimes only a space and a single digit) is the load rating of the axle in metric tons.
 
 The third digit is the type number of the differential gearing mechanism.
 
