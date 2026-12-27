@@ -30,7 +30,7 @@ Engines: 329, 364, 401 hp. Later Cummins N14 with 507 hp was added too <<b4>>.
 
 1997 -> 2003
 
-DAF 95 XF (the "XF" are following the "95").
+DAF 95 XF (the "XF" is following the "95").
 
 XF = eXtra Force
 
@@ -53,7 +53,7 @@ Almost 79,000 95XF were built <<b3>>.
 
 2003 -> 2006
 
-DAF XF 95 (the "XF" are in front the "95").
+DAF XF 95 (the "XF" is in front the "95").
 
 [id=m4,reftext=Mk. 4]
 === Mark 4
@@ -80,6 +80,8 @@ Facelift
 
 [id=m6,reftext=Mk. 6]
 === Mark 6
+
+2022 -> Present
 
 Practically a new truck
 

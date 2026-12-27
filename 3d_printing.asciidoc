@@ -11,9 +11,11 @@ The Internet is full with advices around hobby 3D printing but most of them are 
 
 Most newer printers can easily print in 20 microns (vertical\Z axis) resolution and even less with more careful tuning.
 
-Since I am very impatient and sand the parts any way I usally print in 50 microns. This does leave some visible layer marks that primer can't hide but in most cases they can be easily removed with light sanding or a fiberglass pen.
+Since I am very impatient and sand the parts anyway I usally print in 50 microns. This does leave some visible layer marks that primer can't hide but in most cases they can be easily removed with light sanding or a fiberglass pen.
 
 == Post-processing
+
+Siraya-Tech recommends after the wash to dry all the IPA from parts printed with their resins before curing. I use a heat gun on the lowest setting (about 50 Celsius).
 
 Due to uneven shrinkage of the resin parts (especially long and narrow) can bend and twist. To straighten the parts I dip them for 30-60 seconds (depending on the size and thickness of the part) in hot water (no boiling but hot), clamp them to something stright (like aluminum sanding bar) and let them cool.
 
@@ -31,7 +33,7 @@ For all other parts, anything bigger than a few millimeters square I use 0.8mm t
 
 I try to design any part larger than a brake chamber as hollow which, usally, invlove splitting it to a least two parts.
 
-Not sure it actually save any resin (two separate parts often required more supports compared to a single part) but I think that saving weight and reducing the cross-section for printing justify the effort.
+Not sure it actually save any resin (two separate parts often require more supports compared to a single part) but I think that saving weight and reducing the cross-section for printing justify the effort.
 
 === Tolerance
 
@@ -41,4 +43,4 @@ A part that needs to fit into another part must be at least 0.1mm smaller.
 
 * Of course follow all the safety steps needed for 3D resin printing. 
 
-* When sanding resin parts don't breathe the dust. Use wet sanding or wear a mask
+* When sanding resin parts don't breathe the dust. Use wet sanding and\or wear a mask
