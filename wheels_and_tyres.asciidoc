@@ -20,7 +20,11 @@ There are several standard diameters of wheels:
 
 |17
 |Inner tube
-|For lowloaders and Maxi trailers
+|Lowloaders and Maxi trailers
+
+|17.5
+|Tubeless
+|Lowloaders and Maxi trailers
 
 |19.5
 |Tubeless
@@ -94,7 +98,7 @@ The most common modern tyres are radial - the belts inside the tyres run paralle
 
 === Thread patterns
 
-The tyre thread is selected based on the tyre mission. Different patterns are optimized for steering axles, drive axles or trialers but some tyres come with universal pattern.
+The tyre thread is selected based on the tyre mission. Different patterns are optimized for steering axles, drive axles or trailers but some tyres come with universal pattern.
 
 === Sizes
 
@@ -179,7 +183,7 @@ When the tyre size is written with a dot and two zeros the aspect ratio is very 
 |
 |
 
-|Italeri modern rubber trailer tyre
+|Italeri modern rubber wide tyre
 |
 |
 
