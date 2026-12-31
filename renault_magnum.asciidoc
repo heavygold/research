@@ -488,12 +488,17 @@ Since August 1999 the chassis are painted grey. Before that, Enduro Red was used
 |===
 |Original Color|Standard Equivalent|Hobby Paint Equivalent
 
-|Enduro Red 01712\1712\1733\7301
-|RAL 3000 Flame Red, RAL 3020 Traffic Red, RAL 3001 Signal Red, RAL 3002 Carmine Red
+|Enduro Red 1733\01733\01712\1712\7301
+|RAL 3011 Brown Red, + 
+RAL 3000 Flame Red, +
+RAL 3020 Traffic Red, +
+RAL 3001 Signal Red, +
+RAL 3002 Carmine Red
 |
 
 |Brillant Grey
-|RAL 7016 Anthracite Grey, RAL 7026 Graphite Grey
+|RAL 7016 Anthracite Grey, +
+RAL 7026 Graphite Grey
 |
 
 |===
